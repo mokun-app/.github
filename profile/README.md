@@ -5,7 +5,8 @@
 <h3 align="center">An open-source AI agent for local models</h3>
 
 <p align="center">
-  Chat, code and design on your own computer, with the model you run in LM Studio, Ollama, llama.cpp, vLLM or MLX, or with a cloud model.<br />
+  Chat, code and design on your own computer, with the model you run in LM Studio, Ollama, llama.cpp, vLLM or MLX,<br />
+  or with any frontier model: Claude, GPT, Gemini and more, from almost any provider.<br />
   macOS, Windows and Linux · Apache 2.0 · no account, no analytics
 </p>
 
